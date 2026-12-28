@@ -1,0 +1,57 @@
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build and distribution
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python tools
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Image encoding experiments - generated outputs
+encoded/
+decoded/
+output/
+outputs/
+generated/
+reconstructed/
+
+# Temporary image files
+*.tmp
+*.temp
+
+# Cache and logs
+.cache/
+*.log
+
+# OS-generated files
+.DS_Store
+Thumbs.db
